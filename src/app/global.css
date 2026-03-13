@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-fredoka: 'Fredoka One', cursive;
+  --font-nunito: 'Nunito', sans-serif;
+
+  --color-honey: #F5A623;
+  --color-honey-dark: #E08A00;
+  --color-honey-light: #FFF3D6;
+  --color-honey-pale: #FFFBF0;
+  --color-amber-bee: #D4760A;
+  --color-black-bee: #2C1810;
+  --color-cream: #FFF8E7;
+  --color-text-main: #2C1810;
+  --color-text-muted: #8B6914;
+  --color-bee-green: #58CC02;
+  --color-bee-green-dark: #46A302;
+}
+
+body {
+  font-family: var(--font-nunito);
+  background-color: #F7F3EA;
+  color: #2C1810;
+}
